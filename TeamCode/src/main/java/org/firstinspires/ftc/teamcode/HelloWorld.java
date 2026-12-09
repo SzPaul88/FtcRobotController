@@ -5,7 +5,7 @@ import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
 @Disabled // to stop the code
-@TeleOp // xx@TeleOp or @Autonomous
+@TeleOp // @TeleOp or @Autonomous
 public class HelloWorld extends OpMode {
     @Override
     public void init() {
