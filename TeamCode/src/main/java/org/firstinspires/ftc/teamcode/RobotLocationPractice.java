@@ -18,12 +18,13 @@ public class RobotLocationPractice {
         while (angle > 180) {
             angle -= 360; // subtract until in target range
         }
-        while (angle < 180) {
+        while (angle <= -180) {
             angle +=180; // add until in target range
         }
         return angle; // return the normalized value
 
     }
+
 
     public void turnRobot(double angleChange) {
         angle += angleChange;
